@@ -1,6 +1,6 @@
 Doubly-connected-lozenges
 
-This repository contains two Mathematica notebooks. Both construct limit shapes of some doubly connected domains with a diagonal symmetry in the lozenge tiling model. See [Eriksson, 2026] for more details.
+This repository contains two Mathematica notebooks. Both construct limit shapes of some doubly connected domains with a diagonal symmetry in the lozenge tiling model, using the tangent plane method. See [Eriksson, 2026] for more details.
 
 Notebooks:
 1. DoublyConnectedLozengesHexagon.nb - Irregular hexagon with a hexagonal hole
