@@ -4,7 +4,7 @@ This repository contains two Mathematica notebooks. Both construct limit shapes 
 
 Notebooks:
 1. DoublyConnectedLozengesHexagon.nb - Irregular hexagon with a hexagonal hole
-2. DoublyConnectedLozengesRhombus.nb - Irregular hexagon which a rhombic hole
+2. DoublyConnectedLozengesRhombus.nb - Irregular hexagon with a rhombic hole
 
 To run the notebooks, you need access to Wolfram Mathematica.
 
